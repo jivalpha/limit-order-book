@@ -45,7 +45,3 @@ The spread was about 45% wider when half the orders were market orders. Limit or
 - Orders are random. Real traders react to the market and to each other.
 - When one side of the book is empty there is no spread, so those moments are skipped. This may make the effect look smaller than it is.
 - It doesn't record trade prices, and there are no fees or delays.
-
-## About this project
-
-I wrote the code step by step while learning Python, with an AI tutor explaining ideas and reviewing my work.
